@@ -220,8 +220,8 @@ npm run lint         # Run ESLint
 **Muhammet Bilal Şahin**
 
 🔗 GitHub: <https://github.com/muhammetbilalsahin>
-🌐 Live Demo: <https://your-live-site-link.com>
----
+
+🌐 **Live Demo:** <https://e-pharmacy-taupe-phi.vercel.app>
 
 ## 💼 About This Project
 
